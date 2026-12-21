@@ -18,7 +18,7 @@ const projects = [
     },
     {
         title: "Portfolio Website",
-        desc: "Personal portfolio built with vanilla HTML, CSS, JS.",
+        desc: "Personal portfolio built with vanilla HTML, CSS, and structured data with JavaScript.",
         tags: ["HTML", "CSS", "JavaScript"],
         date: "2026-06-01",
         category: "mini",
@@ -27,8 +27,8 @@ const projects = [
     },
     {
         title: "Discord Bot",
-        desc: "Competitive Matchmaking Bot for Discord using Discord.js library.",
-        tags: ["Python", "Discord.js"],
+        desc: "Competitive Matchmaking Bot for Discord using Discord.py library.",
+        tags: ["Python", "Discord.py"],
         date: "2024-06-01",
         category: "mini",
         team: "individual",
