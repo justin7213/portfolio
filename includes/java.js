@@ -34,6 +34,15 @@ const projects = [
         team: "individual",
         link: "https://github.com/justin7213/Ranked-Bedwars-Discord-Bot",
     },
+    {
+        title: "Car Accessories Catalog Website",
+        desc: "A website for cataloging car accessories with detailed specifications, images, and pricing information.",
+        tags: ["HTML", "CSS", "JavaScript"],
+        date: "2025-06-01",
+        category: "professional",
+        team: "individual",
+        link: "https://jsvariasi.site.je/",
+    },
 ];
 
 const library = [
