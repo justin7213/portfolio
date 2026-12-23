@@ -36,8 +36,8 @@ const projects = [
     },
     {
         title: "Car Accessories Catalog Website",
-        desc: "A website for cataloging car accessories with detailed specifications, images, and pricing information.",
-        tags: ["HTML", "CSS", "JavaScript"],
+        desc: "A website for cataloging car accessories with detailed specifications, images, and pricing information. This website features an admin dashboard and customer can leave their contact information for further inquiries.",
+        tags: ["PHP", "CSS", "JavaScript"],
         date: "2025-06-01",
         category: "professional",
         team: "individual",
